@@ -1,0 +1,69 @@
+{
+  "accuracy": 0.42105263157894735,
+  "macro_f1": 0.2500586441473141,
+  "train_size": 303,
+  "test_size": 76,
+  "classes": [
+    "BUY",
+    "HOLD",
+    "SELL"
+  ],
+  "test_labels": [
+    "BUY",
+    "HOLD",
+    "SELL"
+  ],
+  "threshold_pct": 2.0,
+  "horizon": "24h",
+  "trained_at": "2026-12-21T16:28:08.128090+00:00",
+  "classification_report": {
+    "BUY": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 18.0
+    },
+    "HOLD": {
+      "precision": 0.5,
+      "recall": 0.7894736842105263,
+      "f1-score": 0.6122448979591837,
+      "support": 38.0
+    },
+    "SELL": {
+      "precision": 0.2222222222222222,
+      "recall": 0.1,
+      "f1-score": 0.13793103448275862,
+      "support": 20.0
+    },
+    "accuracy": 0.42105263157894735,
+    "macro avg": {
+      "precision": 0.24074074074074073,
+      "recall": 0.2964912280701754,
+      "f1-score": 0.2500586441473141,
+      "support": 76.0
+    },
+    "weighted avg": {
+      "precision": 0.3084795321637427,
+      "recall": 0.42105263157894735,
+      "f1-score": 0.34242008963294934,
+      "support": 76.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      0,
+      15,
+      3
+    ],
+    [
+      4,
+      30,
+      4
+    ],
+    [
+      3,
+      15,
+      2
+    ]
+  ]
+}
